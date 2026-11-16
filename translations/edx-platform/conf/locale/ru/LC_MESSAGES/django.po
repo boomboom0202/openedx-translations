@@ -20985,14 +20985,8 @@ msgstr "Запись не разрешена"
 msgid "Use a computer with a webcam and a microphone, and the Chrome, Edge, Firefox or Yandex browser."
 msgstr "Нужен компьютер с веб-камерой и микрофоном и браузер Chrome, Edge, Firefox или Яндекс."
 
-msgid "Select Start System Check. A recording page opens in a new tab."
-msgstr "Нажмите «Начать проверку системы». Страница записи откроется в новой вкладке."
-
 msgid "On that page, agree to the recording, allow the camera and the microphone, and share your entire screen."
 msgstr "На этой странице согласитесь на запись, разрешите камеру и микрофон и откройте доступ ко всему экрану."
-
-msgid "Keep the recording tab open, come back to this tab and select Start Exam."
-msgstr "Не закрывая вкладку записи, вернитесь на эту вкладку и нажмите «Начать экзамен»."
 
 msgid "The recording stops by itself when you submit the exam."
 msgstr "Запись остановится сама, когда вы отправите экзамен."
@@ -21189,9 +21183,6 @@ msgstr "Теперь вернитесь к экзамену. Когда отпр
 msgid "Open the exam"
 msgstr "Открыть экзамен"
 
-msgid "Now go back to the tab with the exam and select Start Exam. The recording stops by itself when you submit the exam."
-msgstr "Теперь вернитесь на вкладку с экзаменом и нажмите «Начать экзамен». Запись остановится сама, когда вы отправите экзамен."
-
 msgid "Stop recording"
 msgstr "Остановить запись"
 
@@ -21269,3 +21260,87 @@ msgstr "Звук"
 
 msgid "Swap screen and camera"
 msgstr "Поменять местами экран и камеру"
+
+msgid "Select Start System Check. The recording page opens in this tab."
+msgstr "Нажмите «Начать проверку системы». В этой вкладке откроется страница записи."
+
+msgid "Then select Open the exam there: the exam opens in a new tab. Keep the recording tab open until you submit the exam."
+msgstr "Затем нажмите там «Открыть экзамен»: экзамен откроется в новой вкладке. Не закрывайте вкладку записи, пока не отправите экзамен."
+
+msgid "Rules and requirements of recorded exams"
+msgstr "Правила и требования экзаменов под запись"
+
+msgid "Now open the exam: it opens in a new tab. The recording stops by itself when you submit the exam."
+msgstr "Теперь откройте экзамен: он откроется в новой вкладке. Запись остановится сама, когда вы отправите экзамен."
+
+msgid "Exams under recording"
+msgstr "Экзамены под запись"
+
+msgid "Some exams are taken under recording: your webcam, microphone and screen are recorded while you answer. Here is what you need and how it goes."
+msgstr "Некоторые экзамены сдаются под запись: пока вы отвечаете, записываются ваша веб-камера, микрофон и экран. Здесь написано, что для этого нужно и как всё проходит."
+
+msgid "What you need"
+msgstr "Что нужно"
+
+msgid "A computer or a laptop with a webcam and a microphone. A phone or a tablet will not do: they cannot share the screen."
+msgstr "Компьютер или ноутбук с веб-камерой и микрофоном. Телефон и планшет не подойдут: они не умеют показывать экран."
+
+msgid "The Chrome, Edge, Firefox or Yandex browser, updated to a recent version."
+msgstr "Браузер Chrome, Edge, Firefox или Яндекс, обновлённый до свежей версии."
+
+msgid "A stable internet connection."
+msgstr "Стабильное подключение к интернету."
+
+msgid "One display. Disconnect a second monitor before you begin."
+msgstr "Один монитор. Второй монитор отключите до начала."
+
+msgid "How the exam goes"
+msgstr "Как проходит экзамен"
+
+msgid "Open the exam in your course and select Start System Check. The recording page opens."
+msgstr "Откройте экзамен в курсе и нажмите «Начать проверку системы». Откроется страница записи."
+
+msgid "On the recording page, agree to the recording, turn on the camera and the microphone, share your entire screen and start the recording."
+msgstr "На странице записи согласитесь на запись, включите камеру и микрофон, откройте доступ ко всему экрану и начните запись."
+
+msgid "Select Open the exam on the recording page. The exam opens in a new tab: start it and answer the questions."
+msgstr "На странице записи нажмите «Открыть экзамен». Экзамен откроется в новой вкладке: начните его и отвечайте на вопросы."
+
+msgid "Submit the exam. The recording stops by itself, and the recording tab says it is saved."
+msgstr "Отправьте экзамен. Запись остановится сама, а на вкладке записи появится сообщение, что она сохранена."
+
+msgid "Staff watch the recording and decide whether the exam counts. You are told the result by e-mail."
+msgstr "Сотрудники смотрят запись и решают, засчитывается ли экзамен. Результат придёт вам по электронной почте."
+
+msgid "Rules during the exam"
+msgstr "Правила во время экзамена"
+
+msgid "Stay in front of the camera, alone in the room."
+msgstr "Оставайтесь перед камерой, в комнате не должно быть других людей."
+
+msgid "Do not use other devices, other people's help or materials the exam does not allow."
+msgstr "Не пользуйтесь другими устройствами, чужой помощью и материалами, которые не разрешены на экзамене."
+
+msgid "Do not close the recording tab and do not stop sharing the screen until you have submitted the exam."
+msgstr "Не закрывайте вкладку записи и не прекращайте показ экрана, пока не отправите экзамен."
+
+msgid "If the rules are broken, or a part of the exam is not recorded, the exam may not count."
+msgstr "Если правила нарушены или часть экзамена не записана, экзамен могут не засчитать."
+
+msgid "If something goes wrong"
+msgstr "Если что-то пошло не так"
+
+msgid "The camera or screen sharing stopped: the recording page shows a button to turn it on again."
+msgstr "Камера или показ экрана отключились: на странице записи появится кнопка, чтобы включить их снова."
+
+msgid "You closed the recording tab or the browser: open the recording page again and turn everything on."
+msgstr "Вы закрыли вкладку записи или браузер: откройте страницу записи снова и включите всё заново."
+
+msgid "Back to my recording page"
+msgstr "Вернуться на мою страницу записи"
+
+msgid "Anything else: write to us, and say which course and exam it is."
+msgstr "В остальных случаях напишите нам и укажите курс и экзамен."
+
+msgid "What happens to the recording"
+msgstr "Что происходит с записью"
