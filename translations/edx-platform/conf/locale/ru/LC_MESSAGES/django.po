@@ -20980,3 +20980,292 @@ msgstr "Запись разрешена"
 
 msgid "Recording not allowed"
 msgstr "Запись не разрешена"
+
+# EKTU: the proctoring service (ektu_proctoring).
+msgid "Use a computer with a webcam and a microphone, and the Chrome, Edge, Firefox or Yandex browser."
+msgstr "Нужен компьютер с веб-камерой и микрофоном и браузер Chrome, Edge, Firefox или Яндекс."
+
+msgid "Select Start System Check. A recording page opens in a new tab."
+msgstr "Нажмите «Начать проверку системы». Страница записи откроется в новой вкладке."
+
+msgid "On that page, agree to the recording, allow the camera and the microphone, and share your entire screen."
+msgstr "На этой странице согласитесь на запись, разрешите камеру и микрофон и откройте доступ ко всему экрану."
+
+msgid "Keep the recording tab open, come back to this tab and select Start Exam."
+msgstr "Не закрывая вкладку записи, вернитесь на эту вкладку и нажмите «Начать экзамен»."
+
+msgid "The recording stops by itself when you submit the exam."
+msgstr "Запись остановится сама, когда вы отправите экзамен."
+
+msgid "Camera and microphone are on"
+msgstr "Камера и микрофон включены"
+
+msgid "The camera or the microphone is not available. Allow them in the browser and try again."
+msgstr "Камера или микрофон недоступны. Разрешите их в браузере и попробуйте снова."
+
+msgid "The entire screen is shared"
+msgstr "Открыт доступ ко всему экрану"
+
+msgid "Screen sharing was not allowed. Try again."
+msgstr "Доступ к экрану не разрешён. Попробуйте снова."
+
+msgid "You shared a window or a tab. Share the entire screen instead."
+msgstr "Вы открыли доступ к окну или вкладке. Нужно выбрать весь экран."
+
+msgid "A second display is connected. Disconnect it: it is noted in the record."
+msgstr "Подключён второй монитор. Отключите его: это отмечается в записи."
+
+msgid "The recording cannot start right now. Tell your course team."
+msgstr "Сейчас запись начать нельзя. Сообщите об этом команде курса."
+
+msgid "The recording could not start. Check the internet connection and try again."
+msgstr "Не удалось начать запись. Проверьте подключение к интернету и попробуйте снова."
+
+msgid "The camera stopped. Turn it on again."
+msgstr "Камера отключилась. Включите её снова."
+
+msgid "Screen sharing stopped. Turn it on again."
+msgstr "Доступ к экрану прекратился. Включите его снова."
+
+msgid "The connection is unstable. Do not close this tab: the recording is sent when it returns."
+msgstr "Связь нестабильна. Не закрывайте эту вкладку: запись отправится, когда связь восстановится."
+
+msgid "Saving the recording…"
+msgstr "Сохраняем запись…"
+
+msgid "Stop the recording? Stop only after you have submitted the exam."
+msgstr "Остановить запись? Останавливайте её только после отправки экзамена."
+
+msgid "The recording stops if you close this tab."
+msgstr "Если закрыть эту вкладку, запись остановится."
+
+msgid "Recording started"
+msgstr "Запись началась"
+
+msgid "Exam started"
+msgstr "Экзамен начат"
+
+msgid "Exam submitted"
+msgstr "Экзамен отправлен"
+
+msgid "Recording finished"
+msgstr "Запись завершена"
+
+msgid "Camera stopped"
+msgstr "Камера отключилась"
+
+msgid "Camera turned on again"
+msgstr "Камера снова включена"
+
+msgid "Microphone stopped"
+msgstr "Микрофон отключился"
+
+msgid "Screen sharing stopped"
+msgstr "Доступ к экрану прекратился"
+
+msgid "Screen sharing turned on again"
+msgstr "Доступ к экрану снова включён"
+
+msgid "A second display is connected"
+msgstr "Подключён второй монитор"
+
+msgid "Recording page reopened"
+msgstr "Страница записи открыта заново"
+
+msgid "Unstable connection"
+msgstr "Нестабильная связь"
+
+msgid "No recording received"
+msgstr "Запись не поступала"
+
+msgid "Recording stopped by the learner before the exam ended"
+msgstr "Слушатель остановил запись до конца экзамена"
+
+msgid "Recording page was closed before the exam ended"
+msgstr "Страница записи закрыта до конца экзамена"
+
+msgid "Nothing was recorded"
+msgstr "Ничего не записано"
+
+msgid "Exam attempt ended with an error"
+msgstr "Попытка экзамена завершилась с ошибкой"
+
+msgid "Exam attempt was removed by staff"
+msgstr "Попытка экзамена удалена сотрудником"
+
+msgid "Recording page went silent; session closed"
+msgstr "Страница записи перестала отвечать; сеанс закрыт"
+
+msgid "Recording not started"
+msgstr "Запись не начата"
+
+msgid "Recording in progress"
+msgstr "Идёт запись"
+
+msgid "Finishing"
+msgstr "Завершается"
+
+msgid "Not reviewed"
+msgstr "Не проверено"
+
+msgid "Exam accepted"
+msgstr "Экзамен засчитан"
+
+msgid "Rules were broken"
+msgstr "Правила нарушены"
+
+msgid "Exam recording"
+msgstr "Запись экзамена"
+
+msgid "This page needs JavaScript."
+msgstr "Для этой страницы нужен JavaScript."
+
+msgid "This browser cannot record the exam"
+msgstr "В этом браузере записать экзамен нельзя"
+
+msgid "Open this page on a computer with a webcam, in Chrome, Edge, Firefox or Yandex Browser. Phones and tablets cannot share the screen."
+msgstr "Откройте эту страницу на компьютере с веб-камерой в Chrome, Edge, Firefox или Яндекс Браузере. Телефоны и планшеты не умеют показывать экран."
+
+msgid "Before you begin"
+msgstr "Перед началом"
+
+msgid "This exam is taken under recording. While you take it, this page records:"
+msgstr "Этот экзамен сдаётся под запись. Пока вы его сдаёте, эта страница записывает:"
+
+msgid "your webcam;"
+msgstr "вашу веб-камеру;"
+
+msgid "your microphone;"
+msgstr "ваш микрофон;"
+
+msgid "your entire screen."
+msgstr "весь ваш экран."
+
+msgid "The recording is kept on the servers of {platform} and is watched only by the staff who check that the exam rules were followed."
+msgstr "Запись хранится на серверах {platform}, и её смотрят только сотрудники, которые проверяют соблюдение правил экзамена."
+
+msgid "During the exam:"
+msgstr "Во время экзамена:"
+
+msgid "stay in front of the camera, alone in the room;"
+msgstr "оставайтесь перед камерой, в комнате не должно быть других людей;"
+
+msgid "do not use other devices, other people's help or materials the exam does not allow;"
+msgstr "не пользуйтесь другими устройствами, чужой помощью и материалами, которые не разрешены на экзамене;"
+
+msgid "do not close this tab until you have submitted the exam."
+msgstr "не закрывайте эту вкладку, пока не отправите экзамен."
+
+msgid "I have read this and agree to the recording."
+msgstr "С условиями ознакомлен(а), на запись согласен(на)."
+
+msgid "Turn on the camera and share the screen"
+msgstr "Включите камеру и откройте доступ к экрану"
+
+msgid "The recording was interrupted. Turn everything on again to continue."
+msgstr "Запись прервалась. Чтобы продолжить, включите всё заново."
+
+msgid "Turn on camera and microphone"
+msgstr "Включить камеру и микрофон"
+
+msgid "Say something: the bar should move."
+msgstr "Скажите что-нибудь: полоска должна двигаться."
+
+msgid "Share the entire screen"
+msgstr "Открыть доступ ко всему экрану"
+
+msgid "In the browser window choose the entire screen, not a window or a tab, then confirm."
+msgstr "В окне браузера выберите весь экран, а не окно или вкладку, и подтвердите."
+
+msgid "Start recording"
+msgstr "Начать запись"
+
+msgid "Do not close this tab."
+msgstr "Не закрывайте эту вкладку."
+
+msgid "Now go back to the exam. When you have submitted it, come back here and stop the recording."
+msgstr "Теперь вернитесь к экзамену. Когда отправите его, вернитесь сюда и остановите запись."
+
+msgid "Open the exam"
+msgstr "Открыть экзамен"
+
+msgid "Now go back to the tab with the exam and select Start Exam. The recording stops by itself when you submit the exam."
+msgstr "Теперь вернитесь на вкладку с экзаменом и нажмите «Начать экзамен». Запись остановится сама, когда вы отправите экзамен."
+
+msgid "Stop recording"
+msgstr "Остановить запись"
+
+msgid "The recording is saved"
+msgstr "Запись сохранена"
+
+msgid "You can close this tab."
+msgstr "Эту вкладку можно закрыть."
+
+msgid "Back to the exam"
+msgstr "Вернуться к экзамену"
+
+msgid "Exam recordings"
+msgstr "Записи экзаменов"
+
+msgid "Recordings of proctored exams. Watch a recording and decide whether the exam counts."
+msgstr "Записи экзаменов с прокторингом. Посмотрите запись и решите, засчитывается ли экзамен."
+
+msgid "Any"
+msgstr "Любой"
+
+msgid "Recording"
+msgstr "Запись"
+
+msgid "Exam"
+msgstr "Экзамен"
+
+msgid "Remarks"
+msgstr "Замечания"
+
+msgid "There are no recordings yet."
+msgstr "Записей пока нет."
+
+msgid "All recordings"
+msgstr "Все записи"
+
+msgid "The recording was deleted when its storage period ended."
+msgstr "Запись удалена по окончании срока хранения."
+
+msgid "Part"
+msgstr "Часть"
+
+msgid "Speed"
+msgstr "Скорость"
+
+msgid "The recording is still being prepared: until it is, it plays only from the start."
+msgstr "Запись ещё обрабатывается: пока она воспроизводится только с начала."
+
+msgid "Nothing was recorded."
+msgstr "Ничего не записано."
+
+msgid "What happened"
+msgstr "Что происходило"
+
+msgid "{seconds} s"
+msgstr "{seconds} с"
+
+msgid "Photo taken when the recording started"
+msgstr "Фото в момент начала записи"
+
+msgid "The result is recorded for the exam attempt; the learner is told by e-mail."
+msgstr "Результат записывается в попытку экзамена; слушателю придёт письмо."
+
+msgid "Accept the exam"
+msgstr "Засчитать экзамен"
+
+msgid "A result can be given once the recording has finished."
+msgstr "Результат можно выставить после завершения записи."
+
+msgid "Times are in Kazakhstan time (UTC+5)."
+msgstr "Время указано по Казахстану (UTC+5)."
+
+msgid "Sound"
+msgstr "Звук"
+
+msgid "Swap screen and camera"
+msgstr "Поменять местами экран и камеру"

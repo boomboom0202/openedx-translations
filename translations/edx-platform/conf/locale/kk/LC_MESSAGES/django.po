@@ -28184,3 +28184,289 @@ msgstr "Жазуға рұқсат етілген"
 
 msgid "Recording not allowed"
 msgstr "Жазуға рұқсат етілмеген"
+
+# EKTU: the proctoring service (ektu_proctoring).
+msgid "Use a computer with a webcam and a microphone, and the Chrome, Edge, Firefox or Yandex browser."
+msgstr "Веб-камерасы мен микрофоны бар компьютер және Chrome, Edge, Firefox немесе Яндекс браузері қажет."
+
+msgid "Select Start System Check. A recording page opens in a new tab."
+msgstr "«Жүйені тексеруді іске қосыңыз» түймесін басыңыз. Жазба беті жаңа қойындыда ашылады."
+
+msgid "On that page, agree to the recording, allow the camera and the microphone, and share your entire screen."
+msgstr "Сол бетте жазбаға келісім беріңіз, камера мен микрофонға рұқсат етіңіз және бүкіл экранды көрсетуді қосыңыз."
+
+msgid "Keep the recording tab open, come back to this tab and select Start Exam."
+msgstr "Жазба қойындысын жаппай, осы қойындыға оралып, «Емтиханды бастау» түймесін басыңыз."
+
+msgid "The recording stops by itself when you submit the exam."
+msgstr "Емтиханды тапсырған кезде жазба өздігінен тоқтайды."
+
+msgid "Camera and microphone are on"
+msgstr "Камера мен микрофон қосулы"
+
+msgid "The camera or the microphone is not available. Allow them in the browser and try again."
+msgstr "Камера немесе микрофон қолжетімсіз. Браузерде оларға рұқсат беріп, қайталап көріңіз."
+
+msgid "The entire screen is shared"
+msgstr "Бүкіл экран көрсетіліп тұр"
+
+msgid "Screen sharing was not allowed. Try again."
+msgstr "Экранды көрсетуге рұқсат берілмеді. Қайталап көріңіз."
+
+msgid "You shared a window or a tab. Share the entire screen instead."
+msgstr "Сіз терезені немесе қойындыны таңдадыңыз. Бүкіл экранды таңдау керек."
+
+msgid "A second display is connected. Disconnect it: it is noted in the record."
+msgstr "Екінші монитор қосылған. Оны ажыратыңыз: бұл жазбада белгіленеді."
+
+msgid "The recording cannot start right now. Tell your course team."
+msgstr "Қазір жазбаны бастау мүмкін емес. Бұл туралы курс командасына хабарлаңыз."
+
+msgid "The recording could not start. Check the internet connection and try again."
+msgstr "Жазбаны бастау мүмкін болмады. Интернет байланысын тексеріп, қайталап көріңіз."
+
+msgid "The camera stopped. Turn it on again."
+msgstr "Камера өшіп қалды. Оны қайта қосыңыз."
+
+msgid "Screen sharing stopped. Turn it on again."
+msgstr "Экранды көрсету тоқтады. Оны қайта қосыңыз."
+
+msgid "The connection is unstable. Do not close this tab: the recording is sent when it returns."
+msgstr "Байланыс тұрақсыз. Бұл қойындыны жаппаңыз: байланыс қалпына келгенде жазба жіберіледі."
+
+msgid "Saving the recording…"
+msgstr "Жазба сақталуда…"
+
+msgid "Stop the recording? Stop only after you have submitted the exam."
+msgstr "Жазбаны тоқтату керек пе? Оны тек емтиханды тапсырғаннан кейін тоқтатыңыз."
+
+msgid "The recording stops if you close this tab."
+msgstr "Бұл қойындыны жапсаңыз, жазба тоқтайды."
+
+msgid "Recording started"
+msgstr "Жазба басталды"
+
+msgid "Exam started"
+msgstr "Емтихан басталды"
+
+msgid "Exam submitted"
+msgstr "Емтихан тапсырылды"
+
+msgid "Recording finished"
+msgstr "Жазба аяқталды"
+
+msgid "Camera stopped"
+msgstr "Камера өшіп қалды"
+
+msgid "Camera turned on again"
+msgstr "Камера қайта қосылды"
+
+msgid "Microphone stopped"
+msgstr "Микрофон өшіп қалды"
+
+msgid "Screen sharing stopped"
+msgstr "Экранды көрсету тоқтады"
+
+msgid "Screen sharing turned on again"
+msgstr "Экранды көрсету қайта қосылды"
+
+msgid "A second display is connected"
+msgstr "Екінші монитор қосылған"
+
+msgid "Recording page reopened"
+msgstr "Жазба беті қайта ашылды"
+
+msgid "Unstable connection"
+msgstr "Тұрақсыз байланыс"
+
+msgid "No recording received"
+msgstr "Жазба келіп түспеді"
+
+msgid "Recording stopped by the learner before the exam ended"
+msgstr "Оқушы жазбаны емтихан аяқталғанға дейін тоқтатты"
+
+msgid "Recording page was closed before the exam ended"
+msgstr "Жазба беті емтихан аяқталғанға дейін жабылды"
+
+msgid "Nothing was recorded"
+msgstr "Ештеңе жазылмады"
+
+msgid "Exam attempt ended with an error"
+msgstr "Емтихан әрекеті қатемен аяқталды"
+
+msgid "Exam attempt was removed by staff"
+msgstr "Емтихан әрекетін қызметкер жойды"
+
+msgid "Recording page went silent; session closed"
+msgstr "Жазба беті жауап бермей қалды; сеанс жабылды"
+
+msgid "Recording not started"
+msgstr "Жазба басталған жоқ"
+
+msgid "Recording in progress"
+msgstr "Жазба жүріп жатыр"
+
+msgid "Finishing"
+msgstr "Аяқталуда"
+
+msgid "Not reviewed"
+msgstr "Тексерілмеген"
+
+msgid "Exam accepted"
+msgstr "Емтихан есептелді"
+
+msgid "Rules were broken"
+msgstr "Ережелер бұзылды"
+
+msgid "Exam recording"
+msgstr "Емтихан жазбасы"
+
+msgid "This page needs JavaScript."
+msgstr "Бұл бетке JavaScript қажет."
+
+msgid "This browser cannot record the exam"
+msgstr "Бұл браузерде емтиханды жазу мүмкін емес"
+
+msgid "Open this page on a computer with a webcam, in Chrome, Edge, Firefox or Yandex Browser. Phones and tablets cannot share the screen."
+msgstr "Бұл бетті веб-камерасы бар компьютерде Chrome, Edge, Firefox немесе Яндекс Браузерде ашыңыз. Телефондар мен планшеттер экранды көрсете алмайды."
+
+msgid "Before you begin"
+msgstr "Бастамас бұрын"
+
+msgid "This exam is taken under recording. While you take it, this page records:"
+msgstr "Бұл емтихан жазбамен тапсырылады. Сіз оны тапсырып жатқанда бұл бет мыналарды жазады:"
+
+msgid "your webcam;"
+msgstr "веб-камераңызды;"
+
+msgid "your microphone;"
+msgstr "микрофоныңызды;"
+
+msgid "your entire screen."
+msgstr "бүкіл экраныңызды."
+
+msgid "The recording is kept on the servers of {platform} and is watched only by the staff who check that the exam rules were followed."
+msgstr "Жазба {platform} серверлерінде сақталады және оны тек емтихан ережелерінің сақталуын тексеретін қызметкерлер ғана көреді."
+
+msgid "During the exam:"
+msgstr "Емтихан кезінде:"
+
+msgid "stay in front of the camera, alone in the room;"
+msgstr "камера алдында болыңыз, бөлмеде басқа адамдар болмауы керек;"
+
+msgid "do not use other devices, other people's help or materials the exam does not allow;"
+msgstr "басқа құрылғыларды, өзгелердің көмегін және емтиханда рұқсат етілмеген материалдарды пайдаланбаңыз;"
+
+msgid "do not close this tab until you have submitted the exam."
+msgstr "емтиханды тапсырғанша бұл қойындыны жаппаңыз."
+
+msgid "I have read this and agree to the recording."
+msgstr "Мен мұнымен таныстым және жазбаға келісемін."
+
+msgid "Turn on the camera and share the screen"
+msgstr "Камераны және экранды көрсетуді қосыңыз"
+
+msgid "The recording was interrupted. Turn everything on again to continue."
+msgstr "Жазба үзіліп қалды. Жалғастыру үшін бәрін қайта қосыңыз."
+
+msgid "Turn on camera and microphone"
+msgstr "Камера мен микрофонды қосу"
+
+msgid "Say something: the bar should move."
+msgstr "Бірдеңе айтыңыз: жолақ қозғалуы керек."
+
+msgid "Share the entire screen"
+msgstr "Бүкіл экранды көрсету"
+
+msgid "In the browser window choose the entire screen, not a window or a tab, then confirm."
+msgstr "Браузер терезесінде терезені немесе қойындыны емес, бүкіл экранды таңдап, растаңыз."
+
+msgid "Start recording"
+msgstr "Жазбаны бастау"
+
+msgid "Do not close this tab."
+msgstr "Бұл қойындыны жаппаңыз."
+
+msgid "Now go back to the exam. When you have submitted it, come back here and stop the recording."
+msgstr "Енді емтиханға оралыңыз. Оны тапсырғаннан кейін осында оралып, жазбаны тоқтатыңыз."
+
+msgid "Open the exam"
+msgstr "Емтиханды ашу"
+
+msgid "Now go back to the tab with the exam and select Start Exam. The recording stops by itself when you submit the exam."
+msgstr "Енді емтихан ашылған қойындыға оралып, «Емтиханды бастау» түймесін басыңыз. Емтиханды тапсырған кезде жазба өздігінен тоқтайды."
+
+msgid "Stop recording"
+msgstr "Жазбаны тоқтату"
+
+msgid "The recording is saved"
+msgstr "Жазба сақталды"
+
+msgid "You can close this tab."
+msgstr "Бұл қойындыны жабуға болады."
+
+msgid "Back to the exam"
+msgstr "Емтиханға оралу"
+
+msgid "Exam recordings"
+msgstr "Емтихан жазбалары"
+
+msgid "Recordings of proctored exams. Watch a recording and decide whether the exam counts."
+msgstr "Прокторингпен өткен емтихандардың жазбалары. Жазбаны қарап, емтиханның есептелетінін шешіңіз."
+
+msgid "Any"
+msgstr "Кез келген"
+
+msgid "Recording"
+msgstr "Жазба"
+
+msgid "Remarks"
+msgstr "Ескертулер"
+
+msgid "There are no recordings yet."
+msgstr "Әзірге жазбалар жоқ."
+
+msgid "All recordings"
+msgstr "Барлық жазбалар"
+
+msgid "The recording was deleted when its storage period ended."
+msgstr "Сақтау мерзімі аяқталғандықтан жазба жойылды."
+
+msgid "Part"
+msgstr "Бөлік"
+
+msgid "Speed"
+msgstr "Жылдамдық"
+
+msgid "The recording is still being prepared: until it is, it plays only from the start."
+msgstr "Жазба әлі өңделуде: әзірге ол тек басынан бастап ойнатылады."
+
+msgid "Nothing was recorded."
+msgstr "Ештеңе жазылмады."
+
+msgid "What happened"
+msgstr "Не болды"
+
+msgid "{seconds} s"
+msgstr "{seconds} с"
+
+msgid "Photo taken when the recording started"
+msgstr "Жазба басталған сәттегі фото"
+
+msgid "The result is recorded for the exam attempt; the learner is told by e-mail."
+msgstr "Нәтиже емтихан әрекетіне жазылады; оқушыға хат жіберіледі."
+
+msgid "Accept the exam"
+msgstr "Емтиханды есепке алу"
+
+msgid "A result can be given once the recording has finished."
+msgstr "Нәтижені жазба аяқталғаннан кейін қоюға болады."
+
+msgid "Times are in Kazakhstan time (UTC+5)."
+msgstr "Уақыт Қазақстан уақыты бойынша көрсетілген (UTC+5)."
+
+msgid "Sound"
+msgstr "Дыбыс"
+
+msgid "Swap screen and camera"
+msgstr "Экран мен камераның орнын ауыстыру"
