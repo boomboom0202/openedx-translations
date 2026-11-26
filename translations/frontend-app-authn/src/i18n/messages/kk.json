@@ -177,5 +177,6 @@
   "complete.your.profile.2": "сіздің профиліңіз",
   "register.page.terms.of.service.and.honor.code": "Тіркелгіні жасау арқылы сіз {tosAndHonorCode} келісесіз және {platformName} және әрбір Мүше сіздің жеке деректеріңізді {privacyPolicy} сәйкес өңдейтінін мойындайсыз.",
   "register.page.honor.code": "Мен {platformName} {tosAndHonorCode} келісемін",
-  "register.page.terms.of.service": "Мен {platformName} {termsOfService} келісемін"
+  "register.page.terms.of.service": "Мен {platformName} {termsOfService} келісемін",
+  "ektu.student.google.notice": "Егер сіз ШҚТУ студенті болсаңыз, міндетті түрде Google арқылы {domain} корпоративтік поштаңызбен кіріңіз."
 }

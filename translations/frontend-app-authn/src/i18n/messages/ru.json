@@ -177,5 +177,6 @@
   "complete.your.profile.2": "ваш профиль",
   "register.page.terms.of.service.and.honor.code": "Создавая учетную запись, вы соглашаетесь с {tosAndHonorCode} и подтверждаете, что {platformName} и каждый Участник обрабатывают ваши персональные данные в соответствии с {privacyPolicy} .",
   "register.page.honor.code": "Я согласен с {platformName} {tosAndHonorCode}",
-  "register.page.terms.of.service": "Я согласен с {platformName} {termsOfService}"
+  "register.page.terms.of.service": "Я согласен с {platformName} {termsOfService}",
+  "ektu.student.google.notice": "Если вы студент ВКТУ, обязательно входите через Google под своей корпоративной почтой {domain}."
 }
