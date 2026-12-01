@@ -21344,3 +21344,136 @@ msgstr "В остальных случаях напишите нам и укаж
 
 msgid "What happens to the recording"
 msgstr "Что происходит с записью"
+
+# EKTU: payments log in the staff log, /course-log/payments/ (2026-12-01)
+msgid "Checkout not finished"
+msgstr "Оформление не завершено"
+
+msgid "Time at the bank"
+msgstr "Время в банке"
+
+msgid "Bank's message"
+msgstr "Сообщение банка"
+
+msgid "Reason code"
+msgstr "Код причины"
+
+msgid "Card type"
+msgstr "Тип карты"
+
+msgid "Issuing bank"
+msgstr "Банк-эмитент"
+
+msgid "Issuing bank country"
+msgstr "Страна банка-эмитента"
+
+msgid "3-D Secure"
+msgstr "3-D Secure"
+
+msgid "Approval code"
+msgstr "Код авторизации"
+
+msgid "Reference (RRN)"
+msgstr "Референс (RRN)"
+
+msgid "Cardholder"
+msgstr "Держатель карты"
+
+msgid "Payer e-mail"
+msgstr "E-mail плательщика"
+
+msgid "Payer phone"
+msgstr "Телефон плательщика"
+
+msgid "Payer country (by IP)"
+msgstr "Страна плательщика (по IP)"
+
+msgid "Payer city (by IP)"
+msgstr "Город плательщика (по IP)"
+
+msgid "Checkout opened: {amount}, {mode} track"
+msgstr "Открыто оформление оплаты: {amount}, режим {mode}"
+
+msgid "The bank answered: {reason}"
+msgstr "Ответ банка: {reason}"
+
+msgid "Payment confirmed, access to the course granted"
+msgstr "Оплата подтверждена, доступ к курсу открыт"
+
+msgid "Payment confirmed"
+msgstr "Оплата подтверждена"
+
+msgid "Not completed: {reason}"
+msgstr "Оплата не прошла: {reason}"
+
+msgid "Cancelled, the hold on the card released"
+msgstr "Отменено, блокировка средств на карте снята"
+
+msgid "Refunded to the card: {amount}"
+msgstr "Возвращено на карту: {amount}"
+
+msgid "Payments log"
+msgstr "Журнал оплат"
+
+msgid "Every attempt to pay for a course: who paid, for which course, how much, and what the bank answered. Times are in Kazakhstan time (UTC+5)."
+msgstr "Все попытки оплаты курсов: кто платил, за какой курс, сколько и что ответил банк. Время указано по Казахстану (UTC+5)."
+
+msgid "Payments"
+msgstr "Оплаты"
+
+msgid "Refunded to cards: {count} payments, {money} in total."
+msgstr "Возвращено на карты: платежей — {count}, всего {money}."
+
+msgid "Name, e-mail, login or invoice number"
+msgstr "ФИО, e-mail, логин или номер счёта"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "All statuses"
+msgstr "Все статусы"
+
+msgid "Show checkouts that were not finished"
+msgstr "Показать незавершённые оформления"
+
+msgid "A checkout is not finished when the learner opened the payment page and the bank never heard of it again."
+msgstr "Оформление считается незавершённым, если слушатель открыл страницу оплаты, а банк так и не прислал ответ."
+
+msgid "refunded {amount}"
+msgstr "возвращено {amount}"
+
+msgid "paid {when}"
+msgstr "оплачено {when}"
+
+msgid "Back to payments"
+msgstr "К списку оплат"
+
+msgid "Invoice number"
+msgstr "Номер счёта"
+
+msgid "Access to the course"
+msgstr "Доступ к курсу"
+
+msgid "Granted"
+msgstr "Открыт"
+
+msgid "Not granted"
+msgstr "Не открыт"
+
+msgid "Bank transaction"
+msgstr "Транзакция в банке"
+
+msgid "Checkout opened"
+msgstr "Оформление открыто"
+
+msgid "Last updated"
+msgstr "Последнее изменение"
+
+msgid "Open in the admin"
+msgstr "Открыть в админке"
+
+msgid "The bank's answer"
+msgstr "Ответ банка"
+
+msgid "The bank has not answered about this payment."
+msgstr "Банк не присылал ответа по этому платежу."

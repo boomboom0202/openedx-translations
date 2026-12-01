@@ -28545,3 +28545,133 @@ msgstr "Басқа жағдайларда бізге жазып, курс пен
 
 msgid "What happens to the recording"
 msgstr "Жазбамен не болады"
+
+# EKTU: payments log in the staff log, /course-log/payments/ (2026-12-01)
+msgid "Checkout not finished"
+msgstr "Ресімдеу аяқталмаған"
+
+msgid "Time at the bank"
+msgstr "Банктегі уақыт"
+
+msgid "Bank's message"
+msgstr "Банк хабарламасы"
+
+msgid "Reason code"
+msgstr "Себеп коды"
+
+msgid "Card type"
+msgstr "Карта түрі"
+
+msgid "Issuing bank"
+msgstr "Эмитент банк"
+
+msgid "Issuing bank country"
+msgstr "Эмитент банктің елі"
+
+msgid "3-D Secure"
+msgstr "3-D Secure"
+
+msgid "Approval code"
+msgstr "Авторизация коды"
+
+msgid "Reference (RRN)"
+msgstr "Референс (RRN)"
+
+msgid "Cardholder"
+msgstr "Карта ұстаушы"
+
+msgid "Payer e-mail"
+msgstr "Төлеушінің e-mail-і"
+
+msgid "Payer phone"
+msgstr "Төлеушінің телефоны"
+
+msgid "Payer country (by IP)"
+msgstr "Төлеушінің елі (IP бойынша)"
+
+msgid "Payer city (by IP)"
+msgstr "Төлеушінің қаласы (IP бойынша)"
+
+msgid "Checkout opened: {amount}, {mode} track"
+msgstr "Төлемді ресімдеу ашылды: {amount}, {mode} режимі"
+
+msgid "The bank answered: {reason}"
+msgstr "Банк жауабы: {reason}"
+
+msgid "Payment confirmed, access to the course granted"
+msgstr "Төлем расталды, курсқа қолжетімділік ашылды"
+
+msgid "Payment confirmed"
+msgstr "Төлем расталды"
+
+msgid "Not completed: {reason}"
+msgstr "Төлем өтпеді: {reason}"
+
+msgid "Cancelled, the hold on the card released"
+msgstr "Болдырылмады, картадағы бұғаттау алынды"
+
+msgid "Refunded to the card: {amount}"
+msgstr "Картаға қайтарылды: {amount}"
+
+msgid "Payments log"
+msgstr "Төлемдер журналы"
+
+msgid "Every attempt to pay for a course: who paid, for which course, how much, and what the bank answered. Times are in Kazakhstan time (UTC+5)."
+msgstr "Курстарға төлеудің барлық әрекеттері: кім төледі, қай курс үшін, қанша және банк не жауап берді. Уақыт Қазақстан уақытымен (UTC+5) көрсетілген."
+
+msgid "Payments"
+msgstr "Төлемдер"
+
+msgid "Refunded to cards: {count} payments, {money} in total."
+msgstr "Карталарға қайтарылды: {count} төлем, барлығы {money}."
+
+msgid "Name, e-mail, login or invoice number"
+msgstr "Аты-жөні, e-mail, логин немесе шот нөмірі"
+
+msgid "All statuses"
+msgstr "Барлық күйлер"
+
+msgid "Show checkouts that were not finished"
+msgstr "Аяқталмаған ресімдеулерді көрсету"
+
+msgid "A checkout is not finished when the learner opened the payment page and the bank never heard of it again."
+msgstr "Тыңдаушы төлем бетін ашып, банк жауап жібермесе, ресімдеу аяқталмаған болып саналады."
+
+msgid "refunded {amount}"
+msgstr "қайтарылды {amount}"
+
+msgid "paid {when}"
+msgstr "төленді {when}"
+
+msgid "Back to payments"
+msgstr "Төлемдер тізіміне"
+
+msgid "Invoice number"
+msgstr "Шот нөмірі"
+
+msgid "Access to the course"
+msgstr "Курсқа қолжетімділік"
+
+msgid "Granted"
+msgstr "Ашық"
+
+msgid "Not granted"
+msgstr "Ашылмаған"
+
+msgid "Bank transaction"
+msgstr "Банктегі транзакция"
+
+msgid "Checkout opened"
+msgstr "Ресімдеу ашылды"
+
+msgid "Last updated"
+msgstr "Соңғы өзгеріс"
+
+msgid "Open in the admin"
+msgstr "Әкімшілік бөлімде ашу"
+
+msgid "The bank's answer"
+msgstr "Банк жауабы"
+
+msgid "The bank has not answered about this payment."
+msgstr "Бұл төлем бойынша банк жауап жібермеді."
