@@ -21477,3 +21477,86 @@ msgstr "Ответ банка"
 
 msgid "The bank has not answered about this payment."
 msgstr "Банк не присылал ответа по этому платежу."
+
+# EKTU: work awaiting grading in the staff log, /course-log/grading/ (2026-12-02)
+msgid "Awaiting grading"
+msgstr "Ожидают проверки"
+
+msgid "Assignments awaiting grading"
+msgstr "Задания, ожидающие проверки"
+
+msgid "Work that learners sent in Staff Graded Assignment blocks and nobody has graded yet. Times are in Kazakhstan time (UTC+5)."
+msgstr "Работы, которые слушатели отправили на проверку в заданиях Staff Graded Assignment и которые ещё никто не оценил. Время указано по Казахстану (UTC+5)."
+
+msgid "Not graded"
+msgstr "Не проверено"
+
+msgid "Graded by staff, awaiting approval"
+msgstr "Оценено ассистентом, ждёт утверждения"
+
+msgid "Waiting over a week"
+msgstr "Ждут больше недели"
+
+msgid "Name, e-mail, login, assignment or file"
+msgstr "ФИО, e-mail, логин, задание или файл"
+
+msgid "Waiting"
+msgstr "Ждут"
+
+msgid "Any time"
+msgstr "Любой срок"
+
+msgid "Over a week"
+msgstr "Больше недели"
+
+msgid "Over a month"
+msgstr "Больше месяца"
+
+msgid "A file that a learner uploaded but has not sent for grading yet is not shown. Grades are given in the assignment itself: open it and use its grading screen."
+msgstr "Файлы, которые слушатель загрузил, но ещё не отправил на проверку, здесь не показываются. Оценку ставят в самом задании: откройте его и перейдите к проверке работ."
+
+msgid "Not shown: {count} in assignments deleted from their courses."
+msgstr "Не показаны работы в заданиях, удалённых из курсов: {count}."
+
+msgid "By course"
+msgstr "По курсам"
+
+msgid "Submissions"
+msgstr "Работы"
+
+msgid "Waiting since"
+msgstr "Ждут с"
+
+msgid "Course team"
+msgstr "Команда курса"
+
+msgid "No course team"
+msgstr "Команда курса не назначена"
+
+msgid "Submitted"
+msgstr "Сдано"
+
+msgid "Assignment"
+msgstr "Задание"
+
+msgid "Open the assignment"
+msgstr "Открыть задание"
+
+msgid "Untitled assignment"
+msgstr "Задание без названия"
+
+msgid "sent today"
+msgstr "сдано сегодня"
+
+msgid "waiting {count} day"
+msgid_plural "waiting {count} days"
+msgstr[0] "ждёт {count} день"
+msgstr[1] "ждёт {count} дня"
+msgstr[2] "ждёт {count} дней"
+msgstr[3] "ждёт {count} дня"
+
+msgid "staff grade: {score} of {points}"
+msgstr "оценка ассистента: {score} из {points}"
+
+msgid "staff grade: {score}"
+msgstr "оценка ассистента: {score}"

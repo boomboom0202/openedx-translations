@@ -28675,3 +28675,81 @@ msgstr "Банк жауабы"
 
 msgid "The bank has not answered about this payment."
 msgstr "Бұл төлем бойынша банк жауап жібермеді."
+
+# EKTU: work awaiting grading in the staff log, /course-log/grading/ (2026-12-02)
+msgid "Awaiting grading"
+msgstr "Тексеруді күтуде"
+
+msgid "Assignments awaiting grading"
+msgstr "Тексеруді күтіп тұрған тапсырмалар"
+
+msgid "Work that learners sent in Staff Graded Assignment blocks and nobody has graded yet. Times are in Kazakhstan time (UTC+5)."
+msgstr "Тыңдаушылар Staff Graded Assignment тапсырмаларында тексеруге жіберген, бірақ әлі ешкім бағаламаған жұмыстар. Уақыт Қазақстан уақытымен (UTC+5) көрсетілген."
+
+msgid "Not graded"
+msgstr "Тексерілмеген"
+
+msgid "Graded by staff, awaiting approval"
+msgstr "Ассистент бағалады, бекітуді күтуде"
+
+msgid "Waiting over a week"
+msgstr "Бір аптадан көп күтуде"
+
+msgid "Name, e-mail, login, assignment or file"
+msgstr "Аты-жөні, e-mail, логин, тапсырма немесе файл"
+
+msgid "Waiting"
+msgstr "Күтуде"
+
+msgid "Any time"
+msgstr "Кез келген мерзім"
+
+msgid "Over a week"
+msgstr "Бір аптадан көп"
+
+msgid "Over a month"
+msgstr "Бір айдан көп"
+
+msgid "A file that a learner uploaded but has not sent for grading yet is not shown. Grades are given in the assignment itself: open it and use its grading screen."
+msgstr "Тыңдаушы жүктеген, бірақ әлі тексеруге жібермеген файлдар мұнда көрсетілмейді. Бағаны тапсырманың өзінде қояды: оны ашып, жұмыстарды тексеруге өтіңіз."
+
+msgid "Not shown: {count} in assignments deleted from their courses."
+msgstr "Курстардан жойылған тапсырмалардағы жұмыстар көрсетілмеген: {count}."
+
+msgid "By course"
+msgstr "Курстар бойынша"
+
+msgid "Submissions"
+msgstr "Жұмыстар"
+
+msgid "Waiting since"
+msgstr "Қашаннан бері"
+
+msgid "Course team"
+msgstr "Курс командасы"
+
+msgid "No course team"
+msgstr "Курс командасы тағайындалмаған"
+
+msgid "Submitted"
+msgstr "Тапсырылды"
+
+msgid "Open the assignment"
+msgstr "Тапсырманы ашу"
+
+msgid "Untitled assignment"
+msgstr "Атауы жоқ тапсырма"
+
+msgid "sent today"
+msgstr "бүгін тапсырылды"
+
+msgid "waiting {count} day"
+msgid_plural "waiting {count} days"
+msgstr[0] "{count} күн күтуде"
+msgstr[1] "{count} күн күтуде"
+
+msgid "staff grade: {score} of {points}"
+msgstr "ассистент бағасы: {score} / {points}"
+
+msgid "staff grade: {score}"
+msgstr "ассистент бағасы: {score}"
