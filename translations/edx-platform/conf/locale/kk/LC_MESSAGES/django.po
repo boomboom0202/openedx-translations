@@ -28689,8 +28689,8 @@ msgstr "Тыңдаушылар Staff Graded Assignment тапсырмалары�
 msgid "Not graded"
 msgstr "Тексерілмеген"
 
-msgid "Graded by staff, awaiting approval"
-msgstr "Ассистент бағалады, бекітуді күтуде"
+msgid "Awaiting approval"
+msgstr "Бекітуді күтуде"
 
 msgid "Waiting over a week"
 msgstr "Бір аптадан көп күтуде"
@@ -28748,8 +28748,8 @@ msgid_plural "waiting {count} days"
 msgstr[0] "{count} күн күтуде"
 msgstr[1] "{count} күн күтуде"
 
-msgid "staff grade: {score} of {points}"
-msgstr "ассистент бағасы: {score} / {points}"
+msgid "grade {score} of {points}, a course admin has to approve it"
+msgstr "баға {score} / {points}, оны курс әкімшісі бекітуі керек"
 
-msgid "staff grade: {score}"
-msgstr "ассистент бағасы: {score}"
+msgid "grade {score}, a course admin has to approve it"
+msgstr "баға {score}, оны курс әкімшісі бекітуі керек"

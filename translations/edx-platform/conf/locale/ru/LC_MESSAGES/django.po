@@ -21491,8 +21491,8 @@ msgstr "Работы, которые слушатели отправили на 
 msgid "Not graded"
 msgstr "Не проверено"
 
-msgid "Graded by staff, awaiting approval"
-msgstr "Оценено ассистентом, ждёт утверждения"
+msgid "Awaiting approval"
+msgstr "Ждёт утверждения"
 
 msgid "Waiting over a week"
 msgstr "Ждут больше недели"
@@ -21555,8 +21555,8 @@ msgstr[1] "ждёт {count} дня"
 msgstr[2] "ждёт {count} дней"
 msgstr[3] "ждёт {count} дня"
 
-msgid "staff grade: {score} of {points}"
-msgstr "оценка ассистента: {score} из {points}"
+msgid "grade {score} of {points}, a course admin has to approve it"
+msgstr "оценка {score} из {points}, её должен утвердить администратор курса"
 
-msgid "staff grade: {score}"
-msgstr "оценка ассистента: {score}"
+msgid "grade {score}, a course admin has to approve it"
+msgstr "оценка {score}, её должен утвердить администратор курса"
