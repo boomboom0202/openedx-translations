@@ -28753,3 +28753,7 @@ msgstr "баға {score} / {points}, оны курс әкімшісі бекіт
 
 msgid "grade {score}, a course admin has to approve it"
 msgstr "баға {score}, оны курс әкімшісі бекітуі керек"
+
+# Catalog card of a course with no price
+msgid "Not available for paid enrollment"
+msgstr "Курсты ақылы негізде өту мүмкін емес"

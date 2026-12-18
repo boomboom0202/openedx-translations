@@ -21560,3 +21560,7 @@ msgstr "оценка {score} из {points}, её должен утвердить
 
 msgid "grade {score}, a course admin has to approve it"
 msgstr "оценка {score}, её должен утвердить администратор курса"
+
+# Catalog card of a course with no price
+msgid "Not available for paid enrollment"
+msgstr "Курс недоступен для платного прохождения"
