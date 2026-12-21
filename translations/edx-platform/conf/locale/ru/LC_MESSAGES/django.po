@@ -21564,3 +21564,7 @@ msgstr "оценка {score}, её должен утвердить админи�
 # Catalog card of a course with no price
 msgid "Not available for paid enrollment"
 msgstr "Курс недоступен для платного прохождения"
+
+# Footer link to /price-list
+msgid "Price list"
+msgstr "Прейскурант"

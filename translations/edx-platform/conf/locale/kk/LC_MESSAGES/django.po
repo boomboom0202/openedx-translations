@@ -28757,3 +28757,7 @@ msgstr "баға {score}, оны курс әкімшісі бекітуі кер
 # Catalog card of a course with no price
 msgid "Not available for paid enrollment"
 msgstr "Курсты ақылы негізде өту мүмкін емес"
+
+# Footer link to /price-list
+msgid "Price list"
+msgstr "Прейскурант"
