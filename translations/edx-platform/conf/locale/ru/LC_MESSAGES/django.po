@@ -21568,3 +21568,91 @@ msgstr "Курс недоступен для платного прохожден
 # Footer link to /price-list
 msgid "Price list"
 msgstr "Прейскурант"
+
+# The grading page for course teams at /grading/ (ektu_grading)
+msgid "Grade learners' work"
+msgstr "Проверка работ"
+
+msgid "For course teams"
+msgstr "Преподавателям"
+
+msgid "Assignments that learners of your courses sent for grading. Open a work, look at the file and enter the grade right here."
+msgstr "Задания, которые слушатели ваших курсов отправили на проверку. Откройте работу, посмотрите файл и поставьте оценку прямо здесь."
+
+msgid "Nothing is waiting for a grade in your courses."
+msgstr "В ваших курсах нет работ, которые ждут оценки."
+
+msgid "Learner, assignment or file"
+msgstr "Слушатель, задание или файл"
+
+msgid "The longest waiting come first. Times are in Kazakhstan time (UTC+5)."
+msgstr "Сначала те, что ждут дольше всех. Время казахстанское (UTC+5)."
+
+msgid "The first {count} are shown: reload the page after grading them to see the rest."
+msgstr "Показаны первые {count}: оцените их и обновите страницу, чтобы увидеть остальные."
+
+msgid "Grade the work"
+msgstr "Оценить"
+
+msgid "Change the grade"
+msgstr "Изменить оценку"
+
+msgid "Grade"
+msgstr "Оценка"
+
+msgid "out of {points}"
+msgstr "из {points}"
+
+msgid "graded: {score} of {points}"
+msgstr "оценено: {score} из {points}"
+
+msgid "Place in the course"
+msgstr "Место в курсе"
+
+msgid "Comment for the learner"
+msgstr "Комментарий для слушателя"
+
+msgid "Optional"
+msgstr "Необязательно"
+
+msgid "Download the file"
+msgstr "Скачать файл"
+
+msgid "The browser cannot show this kind of file. Download it and open it on your computer."
+msgstr "Браузер не показывает такие файлы. Скачайте файл и откройте его на компьютере."
+
+msgid "Save the grade"
+msgstr "Поставить оценку"
+
+msgid "Send for approval"
+msgstr "Отправить на утверждение"
+
+msgid "Saving…"
+msgstr "Сохраняем…"
+
+msgid "Course staff suggested {score}. Keep it or enter another grade."
+msgstr "Сотрудник курса предложил оценку {score}. Оставьте её или поставьте другую."
+
+msgid "You are course staff in this course, so the learner will see the grade after a course admin approves it."
+msgstr "Ваша роль в этом курсе — «Сотрудник», поэтому слушатель увидит оценку, когда её утвердит администратор курса."
+
+msgid "Enter a whole number from 0 to {points}."
+msgstr "Введите целое число от 0 до {points}."
+
+msgid "The comment is too long: {limit} characters at most."
+msgstr "Комментарий слишком длинный: можно не больше {limit} символов."
+
+msgid "The grade of this work has changed meanwhile ({grade}). Reload the page to see it."
+msgstr "Пока окно было открыто, оценку этой работы изменили ({grade}). Обновите страницу, чтобы её увидеть."
+
+msgid "A course admin has already confirmed this grade, so only an admin can change it."
+msgstr "Администратор курса уже утвердил эту оценку, изменить её может только он."
+
+msgid "You are signed out. Sign in again in another tab and save the grade once more."
+msgstr "Вы вышли из системы. Войдите снова в другой вкладке и сохраните оценку ещё раз."
+
+msgid "The grade was not saved. Reload the page and try again."
+msgstr "Оценка не сохранилась. Обновите страницу и попробуйте ещё раз."
+
+msgid "Approve the grade"
+msgstr "Утвердить оценку"

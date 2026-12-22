@@ -28761,3 +28761,91 @@ msgstr "Курсты ақылы негізде өту мүмкін емес"
 # Footer link to /price-list
 msgid "Price list"
 msgstr "Прейскурант"
+
+# The grading page for course teams at /grading/ (ektu_grading)
+msgid "Grade learners' work"
+msgstr "Жұмыстарды тексеру"
+
+msgid "For course teams"
+msgstr "Оқытушыларға"
+
+msgid "Assignments that learners of your courses sent for grading. Open a work, look at the file and enter the grade right here."
+msgstr "Курстарыңыздың оқушылары тексеруге жіберген тапсырмалар. Жұмысты ашып, файлды қарап, бағаны осы жерде қойыңыз."
+
+msgid "Nothing is waiting for a grade in your courses."
+msgstr "Курстарыңызда баға күтіп тұрған жұмыс жоқ."
+
+msgid "Learner, assignment or file"
+msgstr "Оқушы, тапсырма немесе файл"
+
+msgid "The longest waiting come first. Times are in Kazakhstan time (UTC+5)."
+msgstr "Алдымен ең ұзақ күткендері тұрады. Уақыт Қазақстан бойынша (UTC+5)."
+
+msgid "The first {count} are shown: reload the page after grading them to see the rest."
+msgstr "Алғашқы {count} көрсетілген: оларды бағалап, қалғандарын көру үшін бетті жаңартыңыз."
+
+msgid "Grade the work"
+msgstr "Бағалау"
+
+msgid "Change the grade"
+msgstr "Бағаны өзгерту"
+
+msgid "Grade"
+msgstr "Баға"
+
+msgid "out of {points}"
+msgstr "/ {points}"
+
+msgid "graded: {score} of {points}"
+msgstr "бағаланды: {score} / {points}"
+
+msgid "Place in the course"
+msgstr "Курстағы орны"
+
+msgid "Comment for the learner"
+msgstr "Оқушыға пікір"
+
+msgid "Optional"
+msgstr "Міндетті емес"
+
+msgid "Download the file"
+msgstr "Файлды жүктеп алу"
+
+msgid "The browser cannot show this kind of file. Download it and open it on your computer."
+msgstr "Браузер мұндай файлды көрсете алмайды. Файлды жүктеп алып, компьютеріңізде ашыңыз."
+
+msgid "Save the grade"
+msgstr "Баға қою"
+
+msgid "Send for approval"
+msgstr "Бекітуге жіберу"
+
+msgid "Saving…"
+msgstr "Сақталуда…"
+
+msgid "Course staff suggested {score}. Keep it or enter another grade."
+msgstr "Курс қызметкері {score} бағасын ұсынды. Оны қалдырыңыз немесе басқа баға қойыңыз."
+
+msgid "You are course staff in this course, so the learner will see the grade after a course admin approves it."
+msgstr "Бұл курстағы рөліңіз — «Қызметкер», сондықтан оқушы бағаны курс әкімшісі бекіткеннен кейін көреді."
+
+msgid "Enter a whole number from 0 to {points}."
+msgstr "0-ден {points}-ге дейінгі бүтін сан енгізіңіз."
+
+msgid "The comment is too long: {limit} characters at most."
+msgstr "Пікір тым ұзын: ең көбі {limit} таңба."
+
+msgid "The grade of this work has changed meanwhile ({grade}). Reload the page to see it."
+msgstr "Терезе ашық тұрғанда бұл жұмыстың бағасы өзгерді ({grade}). Оны көру үшін бетті жаңартыңыз."
+
+msgid "A course admin has already confirmed this grade, so only an admin can change it."
+msgstr "Бұл бағаны курс әкімшісі бекітіп қойған, оны тек әкімші өзгерте алады."
+
+msgid "You are signed out. Sign in again in another tab and save the grade once more."
+msgstr "Сіз жүйеден шығып кеттіңіз. Басқа қойындыда қайта кіріп, бағаны тағы бір рет сақтаңыз."
+
+msgid "The grade was not saved. Reload the page and try again."
+msgstr "Баға сақталмады. Бетті жаңартып, қайталап көріңіз."
+
+msgid "Approve the grade"
+msgstr "Бағаны бекіту"
