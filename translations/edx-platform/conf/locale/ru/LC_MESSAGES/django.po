@@ -21656,3 +21656,122 @@ msgstr "Оценка не сохранилась. Обновите страни�
 
 msgid "Approve the grade"
 msgstr "Утвердить оценку"
+
+# EKTU: learners' progress for course teams
+msgid "Work to grade"
+msgstr "Ждут проверки"
+
+msgid "Learners' progress"
+msgstr "Успеваемость слушателей"
+
+msgid "Sections"
+msgstr "Разделы"
+
+msgid "How the learners of all your courses are doing. Open a course to see the grades of every learner."
+msgstr "Как идут дела у слушателей всех ваших курсов. Откройте курс, чтобы увидеть оценки каждого слушателя."
+
+msgid "The grades of every learner of the course. The results are the same ones that learners see on their Progress page."
+msgstr "Оценки каждого слушателя курса. Итог здесь тот же, что слушатель видит у себя на странице «Прогресс»."
+
+msgid "There are no learners in your courses yet."
+msgstr "В ваших курсах пока нет слушателей."
+
+msgid "Nobody is enrolled in this course yet."
+msgstr "На этот курс пока никто не записан."
+
+msgid "Course name"
+msgstr "Название курса"
+
+msgid "Learners"
+msgstr "Слушатели"
+
+msgid "Average result"
+msgstr "Средний итог"
+
+msgid "Passed the course"
+msgstr "Курс пройден"
+
+msgid "Still learning"
+msgstr "В процессе"
+
+msgid "Nothing done yet"
+msgstr "Ничего не сдано"
+
+msgid "Last visit"
+msgstr "Последний вход"
+
+msgid "never opened"
+msgstr "курс не открывали"
+
+msgid "today"
+msgstr "сегодня"
+
+msgid "certificate issued"
+msgstr "сертификат выдан"
+
+msgid "Grades"
+msgstr "Оценки"
+
+msgid "To pass the course a learner needs {percent}%."
+msgstr "Чтобы пройти курс, нужно набрать {percent}%."
+
+msgid "Assignments that are not done count as 0. The result is made of:"
+msgstr "Несданные задания считаются за 0. Из чего складывается итог:"
+
+msgid "{percent}% of the result"
+msgstr "{percent}% итога"
+
+msgid "the course has no such assignments"
+msgstr "таких заданий в курсе нет"
+
+msgid "assignments: {count}"
+msgstr "заданий: {count}"
+
+msgid "(the settings expect {planned}, the missing ones count as 0)"
+msgstr "(в настройках курса указано {planned}, недостающие считаются за 0)"
+
+msgid "(the lowest results are not counted: {count})"
+msgstr "(худшие результаты не учитываются: {count})"
+
+msgid "Nobody can pass this course now."
+msgstr "Сейчас этот курс нельзя пройти."
+
+msgid "Full marks for every assignment give {highest}%, while {passing}% is needed. Compare the number of assignments and their weights with what the course has."
+msgstr "Даже полные баллы за все задания дают {highest}%, а нужно {passing}%. Сверьте количество заданий и их вес в настройках с тем, что есть в курсе."
+
+msgid "Open the grading settings in Studio"
+msgstr "Открыть настройки оценивания в Studio"
+
+msgid "This course has no graded assignments open to learners, so everybody's result is 0%."
+msgstr "В этом курсе нет открытых слушателям заданий, которые оцениваются, поэтому итог у всех 0%."
+
+msgid "{done} of {count} done"
+msgstr "сдано {done} из {count}"
+
+msgid "{earned} out of {possible}"
+msgstr "{earned} из {possible}"
+
+msgid "Waiting for a grade"
+msgstr "Ждёт проверки"
+
+msgid "Not done"
+msgstr "Не сдано"
+
+msgid "Shown: {count}"
+msgstr "Показано: {count}"
+
+msgid "Open the learner's Progress page in the course"
+msgstr "Открыть страницу «Прогресс» слушателя в курсе"
+
+msgid "{count} day ago"
+msgid_plural "{count} days ago"
+msgstr[0] "{count} день назад"
+msgstr[1] "{count} дня назад"
+msgstr[2] "{count} дней назад"
+msgstr[3] "{count} дня назад"
+
+msgid "Overall result"
+msgstr "Итог"
+
+msgid "{done} of {count}"
+msgstr "{done} из {count}"

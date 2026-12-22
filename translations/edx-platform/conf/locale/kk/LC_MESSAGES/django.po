@@ -28849,3 +28849,120 @@ msgstr "Баға сақталмады. Бетті жаңартып, қайтал
 
 msgid "Approve the grade"
 msgstr "Бағаны бекіту"
+
+# EKTU: learners' progress for course teams
+msgid "Work to grade"
+msgstr "Тексеруді күтуде"
+
+msgid "Learners' progress"
+msgstr "Оқушылардың үлгерімі"
+
+msgid "Sections"
+msgstr "Бөлімдер"
+
+msgid "How the learners of all your courses are doing. Open a course to see the grades of every learner."
+msgstr "Барлық курстарыңыздың оқушылары қалай оқып жатыр. Әр оқушының бағаларын көру үшін курсты ашыңыз."
+
+msgid "The grades of every learner of the course. The results are the same ones that learners see on their Progress page."
+msgstr "Курстың әр оқушысының бағалары. Мұндағы нәтиже оқушының өзінің «Прогресс» бетінде көретін нәтижесімен бірдей."
+
+msgid "There are no learners in your courses yet."
+msgstr "Курстарыңызда әзірге оқушылар жоқ."
+
+msgid "Nobody is enrolled in this course yet."
+msgstr "Бұл курсқа әзірге ешкім жазылмаған."
+
+msgid "Course name"
+msgstr "Курс атауы"
+
+msgid "Learners"
+msgstr "Оқушылар"
+
+msgid "Average result"
+msgstr "Орташа нәтиже"
+
+msgid "Passed the course"
+msgstr "Курс аяқталды"
+
+msgid "Still learning"
+msgstr "Оқып жатыр"
+
+msgid "Nothing done yet"
+msgstr "Ештеңе тапсырылмаған"
+
+msgid "Last visit"
+msgstr "Соңғы кіруі"
+
+msgid "never opened"
+msgstr "курс ашылмаған"
+
+msgid "today"
+msgstr "бүгін"
+
+msgid "certificate issued"
+msgstr "сертификат берілді"
+
+msgid "Grades"
+msgstr "Бағалар"
+
+msgid "To pass the course a learner needs {percent}%."
+msgstr "Курстан өту үшін {percent}% жинау керек."
+
+msgid "Assignments that are not done count as 0. The result is made of:"
+msgstr "Тапсырылмаған тапсырмалар 0 болып есептеледі. Нәтиже мыналардан құралады:"
+
+msgid "{percent}% of the result"
+msgstr "нәтиженің {percent}%-ы"
+
+msgid "the course has no such assignments"
+msgstr "курста мұндай тапсырма жоқ"
+
+msgid "assignments: {count}"
+msgstr "тапсырмалар: {count}"
+
+msgid "(the settings expect {planned}, the missing ones count as 0)"
+msgstr "(курс баптауларында {planned} көрсетілген, жетіспейтіндері 0 болып есептеледі)"
+
+msgid "(the lowest results are not counted: {count})"
+msgstr "(ең төмен нәтижелер есепке алынбайды: {count})"
+
+msgid "Nobody can pass this course now."
+msgstr "Қазір бұл курстан өту мүмкін емес."
+
+msgid "Full marks for every assignment give {highest}%, while {passing}% is needed. Compare the number of assignments and their weights with what the course has."
+msgstr "Барлық тапсырмаға толық балл алғанның өзінде {highest}% шығады, ал {passing}% керек. Баптаулардағы тапсырмалар саны мен үлесін курстағымен салыстырыңыз."
+
+msgid "Open the grading settings in Studio"
+msgstr "Studio-дағы бағалау баптауларын ашу"
+
+msgid "This course has no graded assignments open to learners, so everybody's result is 0%."
+msgstr "Бұл курста оқушыларға ашық бағаланатын тапсырмалар жоқ, сондықтан барлығының нәтижесі 0%."
+
+msgid "{done} of {count} done"
+msgstr "{done} / {count} тапсырылды"
+
+msgid "{earned} out of {possible}"
+msgstr "{earned} / {possible}"
+
+msgid "Waiting for a grade"
+msgstr "Тексеруді күтуде"
+
+msgid "Not done"
+msgstr "Тапсырылмаған"
+
+msgid "Shown: {count}"
+msgstr "Көрсетілді: {count}"
+
+msgid "Open the learner's Progress page in the course"
+msgstr "Оқушының курстағы «Прогресс» бетін ашу"
+
+msgid "{count} day ago"
+msgid_plural "{count} days ago"
+msgstr[0] "{count} күн бұрын"
+msgstr[1] "{count} күн бұрын"
+
+msgid "Overall result"
+msgstr "Жалпы нәтиже"
+
+msgid "{done} of {count}"
+msgstr "{done} / {count}"
